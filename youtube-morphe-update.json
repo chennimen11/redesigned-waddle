@@ -1,6 +1,6 @@
 {
-  "version": "v20.51.39 (patches 1.33.0.mpp)",
-  "versionCode": 20221064,
-  "zipUrl": "https://github.com/j-hc/revanced-magisk-module/releases/download/20221064/youtube-morphe-module-v20.51.39-all.zip",
-  "changelog": "https://raw.githubusercontent.com/j-hc/revanced-magisk-module/update/build.md"
+  "version": "v20.51.39 (patches 1.34.0.mpp)",
+  "versionCode": 1,
+  "zipUrl": "https://github.com/chennimen11/redesigned-waddle/releases/download/1/youtube-morphe-module-v20.51.39-all.zip",
+  "changelog": "https://raw.githubusercontent.com/chennimen11/redesigned-waddle/update/build.md"
 }
